@@ -1,6 +1,7 @@
 <p align="center">
   <img src="./assets/profile-banner.svg" width="100%" alt="Yash Viradiya - Full Stack Developer">
 </p>
+
 # Yash Viradiya
 
 ### Full-Stack Developer · Software Engineer · Technology Enthusiast
