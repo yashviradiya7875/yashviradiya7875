@@ -1,65 +1,69 @@
-\<!-- INTRODUCTION -->
 
-\<h1 align="center">YASH VIRADIYA\<span>.\</span>\</h1>
+<div align="center">
 
-\<h3 align="center">FULL-STACK DEVELOPER & SOFTWARE ENGINEER\</h3>
+# YASH VIRADIYA
 
-\<p align="center">   Building meaningful digital experiences through design, technology and engineering. \</p>
+### FULL-STACK DEVELOPER & SOFTWARE ENGINEER
 
-\<p align="center">   \<a href="[https://yashviradiya.com](https://yashviradiya.com)">PORTFOLIO\</a> \&nbsp; / \&nbsp;   \<a href="[https://www.linkedin.com/in/yash-viradiya-393552279](https://www.linkedin.com/in/yash-viradiya-393552279)">LINKEDIN\</a> \&nbsp; / \&nbsp;   \<a href="mailto\:yashviradiya02\@gmail.com">EMAIL\</a> \</p>
+Building meaningful digital experiences through design, technology and engineering.
+
+[PORTFOLIO](https://yashviradiya.com) · [LINKEDIN](https://www.linkedin.com/in/yash-viradiya-393552279) · [EMAIL](mailto:yashviradiya02@gmail.com)
+
+</div>
 
 ---
 
-## 01 / THE PERSON
+### 01 / ABOUT
 
-I'm Yash, a Full-Stack Developer based in Gujarat, India, with 2+ years of professional experience in building modern web applications and digital solutions.
+I'm Yash, a Full-Stack Developer based in Gujarat, India, with **2+ years of professional experience** building modern web applications and digital solutions.
 
-I enjoy working at the intersection of frontend engineering, backend development and product thinking. My focus is on creating intuitive interfaces, efficient systems and maintainable software.
+I work across frontend engineering, backend development and product thinking, with a focus on creating intuitive interfaces, efficient systems and maintainable software.
 
 I believe great digital products are built through a balance of **creative thinking, technical precision and attention to detail.**
 
-## 02 / THE EXPERTISE
+### 02 / TECHNOLOGY
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux,nodejs,express,php,laravel,mongodb,mysql,git,docker,vite&perline=9](https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux,nodejs,express,php,laravel,mongodb,mysql,git,docker,vite\&perline=9)" /> \</p>
+<div align="center">
 
-\<p align="center">   \<sub>FRONTEND · BACKEND · DATABASES · DEVELOPMENT TOOLS\</sub> \</p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,redux,nodejs,express,php,laravel,mongodb,mysql,git,docker,vite&perline=9" alt="Technology stack" />
 
-## 03 / THE MINDSET
+<br/>
 
-**01 — Build with purpose**
+FRONTEND · BACKEND · DATABASES · DEVELOPMENT TOOLS
 
-Creating solutions that solve real problems and deliver meaningful value.
+</div>
 
-**02 — Design with intention**
+### 03 / MY APPROACH
 
-Combining usability, aesthetics and functionality in every experience.
+| PRINCIPLE | PHILOSOPHY |
+|:---|:---|
+| 01 · CREATE | Build with purpose and solve meaningful problems. |
+| 02 · DESIGN | Combine usability, aesthetics and functionality. |
+| 03 · ENGINEER | Write clean, maintainable and thoughtful code. |
+| 04 · EVOLVE | Keep learning, experimenting and improving. |
 
-**03 — Engineer with precision**
+### 04 / BEYOND CODE
 
-Writing clean, maintainable code and thinking beyond the immediate solution.
-
-**04 — Never stop evolving**
-
-Exploring emerging technologies, new ideas and better ways to build.
-
-## 04 / BEYOND CODE
-
-Interested in visual design, photography, creative exploration and the evolving world of technology.
+Interested in visual design, photography, creative exploration and emerging technologies.
 
 Always curious about the possibilities when creativity and engineering come together.
 
-## 05 / CURRENTLY EXPLORING
+### 05 / CURRENTLY EXPLORING
 
-`TypeScript`   `Next.js`   `AI Engineering`   `System Design`   `Product Development`
+`TypeScript` · `Next.js` · `AI Engineering` · `System Design` · `Product Development`
 
 ---
 
-## LET'S CONNECT.
+<div align="center">
+
+### LET'S CONNECT.
 
 Open to meaningful collaborations, professional opportunities and conversations around technology.
 
-\<p align="center">   \<a href="[https://yashviradiya.com](https://yashviradiya.com)">WEBSITE\</a> \&nbsp; · \&nbsp;   \<a href="[https://www.linkedin.com/in/yash-viradiya-393552279](https://www.linkedin.com/in/yash-viradiya-393552279)">LINKEDIN\</a> \&nbsp; · \&nbsp;   \<a href="mailto\:yashviradiya02\@gmail.com">EMAIL\</a> \&nbsp; · \&nbsp;   \<a href="[https://github.com/yashviradiya7875](https://github.com/yashviradiya7875)">GITHUB\</a> \</p>
+[WEBSITE](https://yashviradiya.com) · [LINKEDIN](https://www.linkedin.com/in/yash-viradiya-393552279) · [EMAIL](mailto:yashviradiya02@gmail.com) · [GITHUB](https://github.com/yashviradiya7875)
 
-\<p align="center">   \<strong>THINK DIFFERENTLY. BUILD INTENTIONALLY.\</strong> \</p>
+**THINK DIFFERENTLY. BUILD INTENTIONALLY.**
 
-\<p align="center">   \<sub>YASH VIRADIYA © 2026\</sub> \</p>
+<sub>YASH VIRADIYA © 2026</sub>
+
+</div>
