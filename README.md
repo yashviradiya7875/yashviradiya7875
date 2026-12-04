@@ -1,30 +1,3 @@
-
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#101114"/>
-      <stop offset="100%" stop-color="#242830"/>
-    </linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M32 0H0V32" fill="none" stroke="#fff" stroke-opacity=".05"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
-  <circle cx="1030" cy="145" r="180" fill="none" stroke="#fff" stroke-opacity=".08"/>
-  <circle cx="1030" cy="145" r="125" fill="none" stroke="#fff" stroke-opacity=".08"/>
-  <text x="72" y="84" fill="#aeb4be" font-family="Arial,sans-serif" font-size="15" letter-spacing="4">DEVELOPER PORTFOLIO / INDIA</text>
-  <text x="68" y="166" fill="#fff" font-family="Arial,sans-serif" font-size="62" font-weight="bold">YASH VIRADIYA</text>
-  <rect x="72" y="192" width="62" height="3" fill="#fff"/>
-  <text x="72" y="232" fill="#d4d7dd" font-family="Arial,sans-serif" font-size="21" letter-spacing="1">FULL-STACK DEVELOPER</text>
-  <text x="72" y="270" fill="#9299a5" font-family="Arial,sans-serif" font-size="14" letter-spacing="2">REACT.JS · NEXT.JS · NODE.JS · LARAVEL</text>
-  <text x="1120" y="285" text-anchor="end" fill="#7d8490" font-family="Arial,sans-serif" font-size="12">YASHVIRADIYA.COM</text>
-</svg>
-
-<p align="center">
-  <img src="./assets/profile-banner.svg" width="100%" alt="Yash Viradiya - Full Stack Developer">
-</p>
-
 # Yash Viradiya
 
 ### Full-Stack Developer · Software Engineer · Technology Enthusiast
@@ -93,10 +66,12 @@ Always happy to connect with developers, designers, founders and people who enjo
 
 **LinkedIn:** [Yash Viradiya](https://www.linkedin.com/in/yash-viradiya-393552279)
 
-**Email:** [yashviradiya02@gmail.com](mailto\:yashviradiya02@gmail.com)
+**Email:** [yashviradiya02@gmail.com](mailto:yashviradiya02@gmail.com)
 
 **GitHub:** [@yashviradiya7875](https://github.com/yashviradiya7875)
 
 ---
 
-\<p align="center">   \<strong>Think. Build. Improve. Repeat.\</strong> \</p>
+<p align="center">
+  <strong>Think. Build. Improve. Repeat.</strong>
+</p>
