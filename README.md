@@ -1,77 +1,40 @@
 # Yash Viradiya
 
-### Full-Stack Developer · Software Engineer · Technology Enthusiast
+### Developer. Creator. Problem Solver.
 
-I turn ideas into meaningful digital experiences through thoughtful design and engineering.
+I turn coffee into code and ideas into experiences.
 
-I'm Yash, a Full-Stack Developer from Gujarat, India, passionate about building modern web applications, solving technical challenges, and creating products that make a difference.
+I'm Yash, a Full-Stack Developer from India who loves building for the web, experimenting with technology, and creating things that make a difference.
 
-With **2+ years of professional development experience**, I work across frontend and backend technologies, combining clean interfaces, efficient application logic, and scalable development practices.
+I believe great development is where **creativity meets engineering.**
 
 ---
 
-## About Me
+### A little about me
 
-- Full-Stack Developer with professional experience in web development.
-- Passionate about building modern, responsive and user-focused applications.
-- Interested in software architecture, product engineering and emerging technologies.
-- Enjoy working across frontend interfaces, backend systems and database architecture.
-- Believe in continuous learning, clean code and meaningful problem-solving.
+- Building things for the web.
+- Exploring ideas, design and technology.
+- Always curious about what's next.
+- Learning something new every day.
 
-## Technical Expertise
+### My playground
 
-**Frontend Development**
+`React` · `Next.js` · `JavaScript` · `TypeScript` · `Node.js` · `Express` · `Laravel` · `PHP` · `MongoDB` · `MySQL` · `Tailwind CSS`
 
-React.js · Next.js · JavaScript · TypeScript · HTML5 · CSS3 · Tailwind CSS · Material UI · Redux
+### Beyond the screen
 
-**Backend Development**
+Design, photography, creative thinking and exploring new possibilities.
 
-Node.js · Express.js · PHP · Laravel · REST APIs · JWT Authentication
+### Find me around the web
 
-**Database & Storage**
-
-MongoDB · MySQL · MongoDB Atlas
-
-**Development Tools**
-
-Git · GitHub · GitLab · Docker · Postman · Vite · NPM · Jira
-
-## What I Enjoy
-
-- Building intuitive and accessible user interfaces.
-- Designing efficient backend architectures.
-- Exploring new technologies and development approaches.
-- Turning complex requirements into simple solutions.
-- Learning about AI, automation and modern software engineering.
-
-## Beyond Development
-
-I enjoy exploring creative ideas, visual design, photography, technology and the intersection of design and engineering.
-
-I believe great software is not just about writing code. It's about understanding people, solving real problems and creating experiences that feel right.
-
-## Currently Exploring
-
-- TypeScript and advanced React patterns
-- Modern Next.js architecture
-- AI-powered development workflows
-- Scalable application architecture
-- Better engineering practices and developer productivity
-
-## Let's Connect
-
-Always happy to connect with developers, designers, founders and people who enjoy creating meaningful things.
-
-**Portfolio:** [yashviradiya.com](https://yashviradiya.com)
-
-**LinkedIn:** [Yash Viradiya](https://www.linkedin.com/in/yash-viradiya-393552279)
-
-**Email:** [yashviradiya02@gmail.com](mailto:yashviradiya02@gmail.com)
-
-**GitHub:** [@yashviradiya7875](https://github.com/yashviradiya7875)
+[Portfolio](https://yashviradiya.com) · [LinkedIn](https://www.linkedin.com/in/yash-viradiya-393552279) · [Email](mailto:yashviradiya02@gmail.com) · [Instagram](https://www.instagram.com/)
 
 ---
 
 <p align="center">
-  <strong>Think. Build. Improve. Repeat.</strong>
+  <samp>BUILD WITH PURPOSE. CREATE WITH PASSION.</samp>
+</p>
+
+<p align="center">
+  <sub>Thanks for stopping by. Have a creative day!</sub>
 </p>
